@@ -30,7 +30,7 @@
 
 ### 7. 联系我们
 如果您对本隐私政策或应用技术支持有任何问题或建议，请通过以下方式联系我们：
-- 电子邮件：`husanbo@gmail.com` / `hsb@myit2017.cn`
+- 电子邮件：`support@thltv.com`
 - 项目主页：<https://github.com/never88gone/thldytv/tree/main/THLTTTV>
 
 ---
@@ -60,5 +60,5 @@ If future updates require revisions to this Privacy Policy, the updated version 
 
 ### 7. Contact Us
 If you have any questions about this Privacy Policy or need support, please contact us:
-- Email: `husanbo@gmail.com` / `hsb@myit2017.cn`
+- Email: `support@thltv.com`
 - Project Page: <https://github.com/never88gone/thldytv/tree/main/THLTTTV>

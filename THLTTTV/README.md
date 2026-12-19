@@ -80,5 +80,5 @@
 
 ## 📮 技术支持与联系 / Support & Contact
 
-* **技术支持邮箱 / Support Email**：`husanbo@gmail.com` / `hsb@myit2017.cn`
+* **技术支持邮箱 / Support Email**：`support@thltv.com`
 * **反馈与建议 / Feedback & Issues**：<https://github.com/never88gone/thldytv/issues>
