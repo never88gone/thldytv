@@ -153,6 +153,12 @@
 
 ---
 
+## 🔗 相关项目 (Related Apps)
+
+* **[糖葫芦T界 (THLUSE) — Apple TV 硬件诊断与显示检测终端](THLTTTV/README.md)** · [隐私政策 (Privacy Policy)](THLTTTV/PrivacyPolicy.md)
+
+---
+
 ## 📝 声明 (Disclaimer)
 
 本项目遵循个人研究与技术展示规范。所有展示素材与交互逻辑均为原生开发技术呈现。如有任何技术问题或建议，欢迎提交 Issue。
